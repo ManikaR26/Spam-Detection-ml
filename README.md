@@ -1,39 +1,46 @@
-# AI-Based Spam Detection System
+# AI-Based Spam Detection & Phishing Prevention System
 
-A machine learning-based project designed to detect spam across multiple channels including calls, emails, and URLs. The system uses data analysis and ML techniques to identify suspicious patterns and classify inputs as spam or legitimate.
-
----
-
-## Project Overview
-
-Spam and phishing attacks are becoming more advanced and harder to detect. This project focuses on building a unified system that can:
-
-- Detect spam calls by analyzing audio features and basic transcript data  
-- Classify emails as spam or not using text-based features  
-- Identify phishing or malicious URLs using extracted patterns  
-
-Instead of relying on a single data source, this system combines multiple pipelines to improve detection accuracy.
+An intelligent multi-modal system designed to detect spam across emails, voice calls, and phishing URLs using machine learning and data-driven techniques.
 
 ---
 
-## Key Features
+## 🚀 Overview
 
-- Multi-source detection: Works on calls, emails, and URLs  
-- Data preprocessing: Cleans and prepares raw data for better performance  
-- Feature extraction: Extracts useful patterns from text, audio, and links  
-- Machine learning models: Uses algorithms like Logistic Regression and SVM  
-- EDA support: Includes visual analysis to understand spam trends  
-- Modular structure: Code is organized so new features can be added easily  
+With the increasing sophistication of spam and phishing attacks, this project builds a unified AI-driven solution to detect malicious activity across multiple communication channels:
+
+- 📞 **Call Detection**: Identifies spam calls using audio features and speech-to-text transcription.
+- 📧 **Email Classification**: Detects spam emails using NLP-based feature extraction.
+- 🔗 **URL Analysis**: Flags phishing URLs using engineered features and pattern analysis.
+
+The system integrates independent pipelines for each data type, enabling accurate and scalable detection.
 
 ---
 
-## Installation & Setup
+## 🔑 Key Features
 
-### Prerequisites
-- Python 3.7+
-- pip
+- **Multi-modal Detection**: Handles audio, text, and URL data in a single system  
+- **NLP Pipeline**: TF-IDF + Logistic Regression for email classification  
+- **Phishing Detection**: 30+ engineered features with Random Forest models  
+- **Audio Processing**: Call transcription using Whisper for analysis  
+- **EDA & Visualization**: Insights into spam patterns using statistical analysis  
+- **Modular Architecture**: Easily extendable to new datasets or detection methods  
 
-### Clone the repository
+---
+
+## 🛠️ Tech Stack
+
+- Python  
+- Scikit-learn  
+- NLP (TF-IDF)  
+- OpenAI Whisper  
+- Pandas, NumPy  
+- Matplotlib, Seaborn  
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone Repository
 ```bash
 git clone https://github.com/your-username/AI_based_spam_detection.git
 cd AI_based_spam_detection
